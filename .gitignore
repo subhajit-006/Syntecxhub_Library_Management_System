@@ -1,0 +1,65 @@
+# Git Ignore file for Library Management System
+
+# Compiled Java files
+*.class
+*.jar
+*.war
+*.ear
+
+# Build directories
+/bin/
+/build/
+/dist/
+/target/
+/out/
+
+# IDE files
+.idea/
+*.iml
+.workspace
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Maven files
+.m2/
+dependency-reduced-pom.xml
+*.pom
+
+# IDE backups
+*.bak
+*.tmp
+
+# Data files (optional - uncomment if you want to exclude)
+# books.txt
+
+# Runtime files
+*.log
+*.out
+
+# OS specific
+.classpath
+.project
+.settings/
+.vscode/
+
+# Test coverage
+*.coverage
+coverage/
+jacoco.xml
+
+# NetBeans
+nbproject/
+build.xml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Gradle
+.gradle/
+gradle.properties
+local.properties
